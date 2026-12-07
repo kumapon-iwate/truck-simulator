@@ -354,6 +354,7 @@
                 <option value="10t_flat">10t 平 (幅2.4m × 長9.6m / 9,500kg)</option>
                 <option value="15t_wing" selected>15t ウィング (幅2.4m × 長9.6m / 12,500kg)</option>
                 <option value="20t_trailer">20t ウィングトレーラー (幅2.4m × 長12.0m / 20,000kg)</option>
+                <option value="26t_trailer">26t ウィングトレーラー (幅2.4m × 長12.0m / 26,000kg)</option>
             </select>
         </div>
 
@@ -550,7 +551,8 @@
                 rearL: 9.0,
                 rearH: 2.535,
                 stepDiff: 0.3 
-            }
+            },
+            "26t_trailer":{ name: "26t ウィングトレーラー", w: 2.4, h: 2.2, l: 12.0, maxWeight: 26000, isStep: false }
         };
 
         let currentTruckType = "15t_wing";
@@ -972,7 +974,6 @@
 
             const canEdit = isWriteAuthorized && !isLocked;
 
-            // ロック中は解除ボタンを表示できるようにする（PC版のみ解除ボタン単体表示）
             const controlPanel = document.getElementById('control-panel');
             if (controlPanel) {
                 controlPanel.style.display =
