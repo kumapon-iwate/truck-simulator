@@ -384,6 +384,12 @@
                 <button class="btn-preset" id="preset-las1000-1000">
                     ④ ラス(1000)1000㎡ <span>(2.0m / 1.0t)</span>
                 </button>
+                <button class="btn-preset" id="preset-phi16-400">
+                    ⑤ Φ16x400x30=1200本 <span>(1.1m / 815kg)</span>
+                </button>
+                <button class="btn-preset" id="preset-phi9-200">
+                    ⑥ Φ9x200x30=9600本 <span>(1.1m / 1102kg)</span>
+                </button>
             </div>
         </div>
 
@@ -1695,6 +1701,14 @@
 
         document.getElementById('preset-las1000-1000').addEventListener('click', () => {
             addPresetCargo(0.7, 0.6, 2.0, 1000, 'ラス(1000)1000㎡');
+        });
+
+        document.getElementById('preset-phi16-400').addEventListener('click', () => {
+            addPresetCargo(1.1, 0.5, 1.1, 815, 'Φ16x400x30=1200本');
+        });
+
+        document.getElementById('preset-phi9-200').addEventListener('click', () => {
+            addPresetCargo(1.1, 0.5, 1.1, 1102, 'Φ9x200x30=9600本');
         });
 
         const tempV = new THREE.Vector3();
